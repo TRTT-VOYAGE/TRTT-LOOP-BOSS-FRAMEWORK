@@ -1,0 +1,57 @@
+name: Validate Loop Boss documentation
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "assets/diamond-king-infinite-loop.svg"
+      - ".github/workflows/validate-docs.yml"
+  push:
+    branches:
+      - "feat/diamond-king-infinite-loop-child-1"
+    paths:
+      - "README.md"
+      - "assets/diamond-king-infinite-loop.svg"
+      - ".github/workflows/validate-docs.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-docs:
+    name: Validate README and architecture SVG
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Validate documentation and SVG
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          readme = Path("README.md").read_text(encoding="utf-8")
+          required = [
+              "LOOP BOSS — DIAMOND KING LOOP",
+              "DIAMOND KING ASSISTANT",
+              "Spider Web Loop",
+              "GUP Loop",
+              "Only Child PR. No Mother PR.",
+          ]
+          missing = [item for item in required if item not in readme]
+          if missing:
+              raise SystemExit("README missing required identity/content: " + ", ".join(missing))
+
+          svg_path = Path("assets/diamond-king-infinite-loop.svg")
+          root = ET.parse(svg_path).getroot()
+          if not root.tag.endswith("svg"):
+              raise SystemExit("Architecture asset is not an SVG document")
+          svg_text = "".join(root.itertext())
+          for item in ["LOOP BOSS", "DIAMOND KING ASSISTANT", "SPIDER WEB LOOP", "GUP LOOP"]:
+              if item not in svg_text:
+                  raise SystemExit("SVG missing required label: " + item)
+
+          print("PASS: README identity/content markers are present.")
+          print("PASS: Architecture SVG is well-formed XML and contains required labels.")
+          PY

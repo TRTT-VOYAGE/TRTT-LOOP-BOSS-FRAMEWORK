@@ -1,58 +1,99 @@
-# TRTT-Spider-Web-Framework
+# LOOP BOSS — DIAMOND KING LOOP
 
----
+<p align="center">
+  <img src="assets/diamond-king-infinite-loop.svg" alt="LOOP BOSS — DIAMOND KING LOOP architecture" width="100%" />
+</p>
 
-## TRTT Voyage Cosmic GitOps Crown
+<p align="center">
 
-<p align="center"><a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/TRTT%20Voyage_%20Cosmic%20GitOps%20Crown.png"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/TRTT%20Voyage_%20Cosmic%20GitOps%20Crown.png" alt="TRTT Voyage Cosmic GitOps Crown — master brand reference" width="720" /></a></p>
+**LOOP BOSS — DIAMOND KING LOOP**
 
-**TRTT Voyage — Brotherhood • Vision • Innovation • Truth**  
-**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+**Human Leader:** ABU TAHER | DIAMOND KING  
+**AI Identity:** DIAMOND KING ASSISTANT
 
-### Six Operational Hubs
+**YOU ASSIST, I LEAD. GITHUB PROVES.**
 
-| Hub | Canonical repository | Responsibility |
+</p>
+
+## The idea in 30 seconds
+
+One continuous operating cycle:
+
+**Spider Web Loop → GUP Loop → Spider Web Loop → GUP Loop → …**
+
+- **Spider Web Loop:** selects the next authorized, bounded, non-duplicate task.
+- **GUP Loop:** plans, checks evidence, validates the exact Child PR and merges only when every required gate passes.
+- **DIAMOND KING ASSISTANT:** coordinates the work, prepares changes, checks evidence and reports blockers under the Owner's delegation.
+- **LOOP BOSS:** the unified name for this complete operating cycle and its coordination identity.
+
+**PR never stops. Merge never stops.** Work continues through eligible Child PRs; a blocked or failing PR waits for its required fix, review, permission or check. This describes a repeatable workflow, not an always-running autonomous service.
+
+**Only Child PR. No Mother PR.** One focused task, one repository, one Child PR. Do not bundle unrelated work into a parent PR.
+
+## Who leads
+
+| Layer | Identity | Responsibility |
+|---|---|---|
+| Human leadership | **ABU TAHER | DIAMOND KING** | Owns the project, sets direction and retains human authority. |
+| AI coordination | **DIAMOND KING ASSISTANT** | Assists with planning, implementation, evidence checks and reporting within delegated scope. |
+| Unified workflow | **LOOP BOSS — DIAMOND KING LOOP** | Coordinates the repeating Spider Web → GUP → Spider Web cycle. |
+| Work stages | **Spider Web Loop + GUP Loop** | Selects work, prepares one Child PR, validates it and returns to the next eligible task after merge. |
+
+## The repeating workflow
+
+1. **Spider Web — Select:** choose one authorized, small and non-duplicate task.
+2. **Build — Child PR:** implement on a dedicated branch and open one focused Child PR. Never push directly to the default branch.
+3. **GUP — Plan:** confirm repository, base branch, task scope, dependencies and exact PR head SHA.
+4. **GUP — Check:** inspect GitHub Actions and required status checks for that exact head; review the diff, tests, privacy and mergeability.
+5. **GUP — Decide:** merge only when all required checks and reviews pass and GitHub permissions allow it. Otherwise mark the PR BLOCKED or WAITING and report the exact reason.
+6. **Return:** after a verified eligible merge, Spider Web selects the next task. The loop repeats.
+
+**PASS is evidence, not a decoration.** Missing, pending, skipped-required or failing checks are not PASS. A merge does not prove deployment or production runtime.
+
+## Child PR #1
+
+**Title:** `[DIAMOND KING] Child PR - Spider Web Loop #1`
+
+**Description:**
+
+> This is Child PR, part of Spider Web -> GUP Infinite Loop. After merge, next Child PR will come.
+
+This Child PR introduces the LOOP BOSS — DIAMOND KING LOOP identity, its architecture diagram and the operating guide. It does not create a Mother PR, change repository protections, deploy software or start an always-on worker.
+
+## Six-hub ecosystem
+
+These links are portfolio navigation, not proof of runtime integration or shared data flow.
+
+| Hub | Repository | Responsibility |
 |---|---|---|
 | Governance | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Ownership, policy, privacy, security and evidence |
 | AI Factory / GitOps | [DR-DK-SOVEREIGN-AI-OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Inventory orchestration, quality gates, tests and PR preparation |
 | CRM Product | [TRTT-CLIENTFLOW](https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW) | CRM product runtime, workflows and data contracts |
 | Publishing | [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Editorial, SEO and publishing handoff |
-| Blogger Theme | [TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Blogger XML, design system, responsive layout and assets |
+| Blogger Theme | [Blogger Theme Design Center](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Blogger XML, design system, responsive layout and assets |
 | Registry / Discovery | [GitHub-SEO-Spider-Web-](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Public repository catalogue, discovery and verified status links |
 
-These links provide portfolio navigation only. They do not, by themselves, prove a runtime integration, data flow, deployment or automated connection. This repository retains its own purpose, source history, licence, technical boundaries and maintenance status.
+## Repository identity
 
----
+> **Repo Name:** TRTT-VOYAGE/TRTT-Spider-Web-Framework  
+> **System Name:** LOOP BOSS — DIAMOND KING LOOP  
+> **AI Identity:** DIAMOND KING ASSISTANT  
+> **Human Leader:** ABU TAHER | DIAMOND KING  
+> **Job:** Documentation and visual framework for the repeating Spider Web/GUP operating cycle.  
+> **Connects To:** Six-hub links above are portfolio navigation only; no runtime dependency is verified here.  
+> **Input:** Maintainer-authored architecture notes, task scope and GitHub PR/check metadata.  
+> **Output:** SVG architecture diagram and workflow documentation.  
+> **Rule:** [TheRules — Owner-Governed GitOps Pipeline](https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/governance/OWNER-GOVERNED-GITOPS-PIPELINE.md).
 
-## Six-Hub README Image Gallery
+## Boundaries and evidence
 
-Each image is the official visual asset used by that hub's own README. Select an image to open the corresponding repository README. These are README artwork previews, not full-page screenshots or proof of a technical integration.
+- No direct push to `main`; use a dedicated feature branch and a focused Child PR.
+- No Mother PR and no unrelated multi-task PR.
+- No self-approval, required-review bypass or failed-check bypass.
+- Merge only under the active Owner delegation, with exact-head checks, required human reviews, mergeability and GitHub permissions satisfied.
+- No branch deletion, release or deployment is included in this change.
+- Report `PASS`, `FAIL`, `NOT TESTED`, `BLOCKED` and `WAITING FOR OWNER` accurately.
 
-<div align="center">
-<table>
-<tr>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/TheRules/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/assets/brand/trtt-voyage-the-rules-banner.svg" alt="TheRules — Governance README" width="180"></a><br><sub>GOVERNANCE · TheRules</sub></td>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/01-sovereign-ai-os.svg" alt="DR-DK Sovereign AI OS — Factory README" width="180"></a><br><sub>FACTORY · DR-DK SOVEREIGN AI OS</sub></td>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/02-clientflow.svg" alt="TRTT ClientFlow — CRM Product README" width="180"></a><br><sub>CRM PRODUCT · TRTT-CLIENTFLOW</sub></td>
-</tr>
-<tr>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/03-publishing.svg" alt="TRTT Voyage Publishing — Publishing README" width="180"></a><br><sub>PUBLISHING · TRTT Voyage Publishing</sub></td>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/04-blogger-theme.svg" alt="Blogger Theme Design Center — Presentation README" width="180"></a><br><sub>BLOGGER THEME · DESIGN CENTER</sub></td>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/05-github-seo-spider-web.svg" alt="GitHub SEO Spider Web — Discovery README" width="180"></a><br><sub>DISCOVERY · GITHUB SEO SPIDER WEB</sub></td>
-</tr>
-</table>
-</div>
-
-> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
-
----
-
-## Public Spider Web Connection
-
-- **Public directory:** [TRTT Voyage Spider Web](https://trtt-voyage.github.io/TRTT-Voyage-Publishing-Website/spider-web.html)
-- **Repository role:** Spider Web framework workspace
-- **Directory relationship:** Public portfolio listing and navigation only.
-- **Technical dependency:** `false` — this listing does not establish a runtime, API, shared-data, deployment, or automated workflow integration.
-- **Registry source:** [public-spider-web-graph.json](https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json)
-
-Lists the framework as a public portfolio and discovery entry; no framework code or runtime dependency is introduced. The directory link is a discovery aid, not a claim of production readiness, external validation, search ranking, or a technical integration.
+**LOOP BOSS — DIAMOND KING LOOP**  
+**DIAMOND KING ASSISTANT · ABU TAHER | DIAMOND KING**  
+**Spider Web Loop → GUP Loop → Repeat.**
