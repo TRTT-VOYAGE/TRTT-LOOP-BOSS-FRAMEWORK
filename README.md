@@ -73,6 +73,10 @@ These links are portfolio navigation, not proof of runtime integration or shared
 | Blogger Theme | [Blogger Theme Design Center](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Blogger XML, design system, responsive layout and assets |
 | Registry / Discovery | [GitHub-SEO-Spider-Web-](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Public repository catalogue, discovery and verified status links |
 
+## Identity asset placement reference
+
+See [LOOP BOSS Identity Asset Placement Contract](docs/LOOP-BOSS-IDENTITY-ASSET-PLACEMENT.md) for the canonical Super SVG source, DR-DK OS PNG/SVG paths, README image order, and future Owner PNG handling.
+
 ## Repository identity
 
 > **Repo Name:** TRTT-VOYAGE/TRTT-Spider-Web-Framework  
