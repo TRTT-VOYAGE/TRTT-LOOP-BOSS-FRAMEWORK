@@ -1,46 +1,52 @@
-# TRTT Spider Web Framework
+# LOOP BOSS — DIAMOND KING LOOP
 
 <p align="center">
-  <img src="assets/diamond-king-infinite-loop.svg" alt="TRTT Voyage — Diamond King Infinite Loop" width="100%" />
+  <img src="assets/diamond-king-infinite-loop.svg" alt="LOOP BOSS — DIAMOND KING LOOP architecture" width="100%" />
 </p>
 
 <p align="center">
 
-**ABU TAHER | DIAMOND KING | TRTT-VOYAGE**
+**LOOP BOSS — DIAMOND KING LOOP**
 
-**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+**Human Leader:** ABU TAHER | DIAMOND KING  
+**AI Identity:** DIAMOND KING ASSISTANT
+
+**YOU ASSIST, I LEAD. GITHUB PROVES.**
 
 </p>
 
 ## The idea in 30 seconds
 
-The work cycle is simple:
+One continuous operating cycle:
 
-**Spider Web → GUP → Spider Web → GUP → …**
+**Spider Web Loop → GUP Loop → Spider Web Loop → GUP Loop → …**
 
-- **PR never stops:** when one scoped task is complete, Spider Web selects the next eligible work item.
-- **Merge never stops:** GUP validates each Child PR and merges only when every required gate passes.
-- **Only Child PR:** one focused task, one repository, one Child PR.
-- **No Mother PR:** do not bundle unrelated child work into a parent pull request.
+- **Spider Web Loop:** selects the next authorized, bounded, non-duplicate task.
+- **GUP Loop:** plans, checks evidence, validates the exact Child PR and merges only when every required gate passes.
+- **DIAMOND KING ASSISTANT:** coordinates the work, prepares changes, checks evidence and reports blockers under the Owner's delegation.
+- **LOOP BOSS:** the unified name for this complete operating cycle and its coordination identity.
 
-A loop is a repeatable operating model. It is not a claim that an autonomous service is running continuously in the background.
+**PR never stops. Merge never stops.** Work continues through eligible Child PRs; a blocked or failing PR waits for its required fix, review, permission or check. This describes a repeatable workflow, not an always-running autonomous service.
+
+**Only Child PR. No Mother PR.** One focused task, one repository, one Child PR. Do not bundle unrelated work into a parent PR.
 
 ## Who leads
 
-| Layer | Role | Responsibility |
+| Layer | Identity | Responsibility |
 |---|---|---|
-| **TRTT LOOP** | Human leadership | Thinking · Roksana · Truth · Travel. ABU TAHER leads and retains ownership. |
-| **DIAMOND KING LOOP** | AI manager | Coordinates authorized work, checks evidence, routes tasks and reports blockers. |
-| **SPIDER WEB + GUP** | Worker workflow | Selects the next bounded task, prepares a Child PR, validates it and returns to Spider Web after an eligible merge. |
+| Human leadership | **ABU TAHER | DIAMOND KING** | Owns the project, sets direction and retains human authority. |
+| AI coordination | **DIAMOND KING ASSISTANT** | Assists with planning, implementation, evidence checks and reporting within delegated scope. |
+| Unified workflow | **LOOP BOSS — DIAMOND KING LOOP** | Coordinates the repeating Spider Web → GUP → Spider Web cycle. |
+| Work stages | **Spider Web Loop + GUP Loop** | Selects work, prepares one Child PR, validates it and returns to the next eligible task after merge. |
 
 ## The repeating workflow
 
-1. **Spider Web — Select:** choose one small, non-duplicate task from the authorized queue.
-2. **Build — Child PR:** use a dedicated branch and open one focused Child PR. Never push directly to the default branch.
+1. **Spider Web — Select:** choose one authorized, small and non-duplicate task.
+2. **Build — Child PR:** implement on a dedicated branch and open one focused Child PR. Never push directly to the default branch.
 3. **GUP — Plan:** confirm repository, base branch, task scope, dependencies and exact PR head SHA.
 4. **GUP — Check:** inspect GitHub Actions and required status checks for that exact head; review the diff, tests, privacy and mergeability.
-5. **GUP — Decide:** if all required checks and reviews pass and GitHub permits the merge, perform the delegated merge. Otherwise mark the PR BLOCKED or WAITING and report the exact reason.
-6. **Return:** after a verified merge, Spider Web selects the next eligible Child PR. The cycle repeats.
+5. **GUP — Decide:** merge only when all required checks and reviews pass and GitHub permissions allow it. Otherwise mark the PR BLOCKED or WAITING and report the exact reason.
+6. **Return:** after a verified eligible merge, Spider Web selects the next task. The loop repeats.
 
 **PASS is evidence, not a decoration.** Missing, pending, skipped-required or failing checks are not PASS. A merge does not prove deployment or production runtime.
 
@@ -52,7 +58,7 @@ A loop is a repeatable operating model. It is not a claim that an autonomous ser
 
 > This is Child PR, part of Spider Web -> GUP Infinite Loop. After merge, next Child PR will come.
 
-This first Child PR establishes the loop diagram and the short operating guide. It does not create a Mother PR, change repository protections, deploy software or start an always-on worker.
+This Child PR introduces the LOOP BOSS — DIAMOND KING LOOP identity, its architecture diagram and the operating guide. It does not create a Mother PR, change repository protections, deploy software or start an always-on worker.
 
 ## Six-hub ecosystem
 
@@ -70,7 +76,10 @@ These links are portfolio navigation, not proof of runtime integration or shared
 ## Repository identity
 
 > **Repo Name:** TRTT-VOYAGE/TRTT-Spider-Web-Framework  
-> **Job:** Documentation and visual framework for the Spider Web work-cycle concept.  
+> **System Name:** LOOP BOSS — DIAMOND KING LOOP  
+> **AI Identity:** DIAMOND KING ASSISTANT  
+> **Human Leader:** ABU TAHER | DIAMOND KING  
+> **Job:** Documentation and visual framework for the repeating Spider Web/GUP operating cycle.  
 > **Connects To:** Six-hub links above are portfolio navigation only; no runtime dependency is verified here.  
 > **Input:** Maintainer-authored architecture notes, task scope and GitHub PR/check metadata.  
 > **Output:** SVG architecture diagram and workflow documentation.  
@@ -85,4 +94,6 @@ These links are portfolio navigation, not proof of runtime integration or shared
 - No branch deletion, release or deployment is included in this change.
 - Report `PASS`, `FAIL`, `NOT TESTED`, `BLOCKED` and `WAITING FOR OWNER` accurately.
 
-**TRTT Voyage:** Thinking · Roksana · Truth · Travel.
+**LOOP BOSS — DIAMOND KING LOOP**  
+**DIAMOND KING ASSISTANT · ABU TAHER | DIAMOND KING**  
+**Spider Web Loop → GUP Loop → Repeat.**
