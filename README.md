@@ -1,58 +1,88 @@
-# TRTT-Spider-Web-Framework
+# TRTT Spider Web Framework
 
----
+<p align="center">
+  <img src="assets/diamond-king-infinite-loop.svg" alt="TRTT Voyage — Diamond King Infinite Loop" width="100%" />
+</p>
 
-## TRTT Voyage Cosmic GitOps Crown
+<p align="center">
 
-<p align="center"><a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/TRTT%20Voyage_%20Cosmic%20GitOps%20Crown.png"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/TRTT%20Voyage_%20Cosmic%20GitOps%20Crown.png" alt="TRTT Voyage Cosmic GitOps Crown — master brand reference" width="720" /></a></p>
+**ABU TAHER | DIAMOND KING | TRTT-VOYAGE**
 
-**TRTT Voyage — Brotherhood • Vision • Innovation • Truth**  
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
-### Six Operational Hubs
+</p>
 
-| Hub | Canonical repository | Responsibility |
+## The idea in 30 seconds
+
+The work cycle is simple:
+
+**Spider Web → GUP → Spider Web → GUP → …**
+
+- **PR never stops:** when one scoped task is complete, Spider Web selects the next eligible work item.
+- **Merge never stops:** GUP validates each Child PR and merges only when every required gate passes.
+- **Only Child PR:** one focused task, one repository, one Child PR.
+- **No Mother PR:** do not bundle unrelated child work into a parent pull request.
+
+A loop is a repeatable operating model. It is not a claim that an autonomous service is running continuously in the background.
+
+## Who leads
+
+| Layer | Role | Responsibility |
+|---|---|---|
+| **TRTT LOOP** | Human leadership | Thinking · Roksana · Truth · Travel. ABU TAHER leads and retains ownership. |
+| **DIAMOND KING LOOP** | AI manager | Coordinates authorized work, checks evidence, routes tasks and reports blockers. |
+| **SPIDER WEB + GUP** | Worker workflow | Selects the next bounded task, prepares a Child PR, validates it and returns to Spider Web after an eligible merge. |
+
+## The repeating workflow
+
+1. **Spider Web — Select:** choose one small, non-duplicate task from the authorized queue.
+2. **Build — Child PR:** use a dedicated branch and open one focused Child PR. Never push directly to the default branch.
+3. **GUP — Plan:** confirm repository, base branch, task scope, dependencies and exact PR head SHA.
+4. **GUP — Check:** inspect GitHub Actions and required status checks for that exact head; review the diff, tests, privacy and mergeability.
+5. **GUP — Decide:** if all required checks and reviews pass and GitHub permits the merge, perform the delegated merge. Otherwise mark the PR BLOCKED or WAITING and report the exact reason.
+6. **Return:** after a verified merge, Spider Web selects the next eligible Child PR. The cycle repeats.
+
+**PASS is evidence, not a decoration.** Missing, pending, skipped-required or failing checks are not PASS. A merge does not prove deployment or production runtime.
+
+## Child PR #1
+
+**Title:** `[DIAMOND KING] Child PR - Spider Web Loop #1`
+
+**Description:**
+
+> This is Child PR, part of Spider Web -> GUP Infinite Loop. After merge, next Child PR will come.
+
+This first Child PR establishes the loop diagram and the short operating guide. It does not create a Mother PR, change repository protections, deploy software or start an always-on worker.
+
+## Six-hub ecosystem
+
+These links are portfolio navigation, not proof of runtime integration or shared data flow.
+
+| Hub | Repository | Responsibility |
 |---|---|---|
 | Governance | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Ownership, policy, privacy, security and evidence |
 | AI Factory / GitOps | [DR-DK-SOVEREIGN-AI-OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Inventory orchestration, quality gates, tests and PR preparation |
 | CRM Product | [TRTT-CLIENTFLOW](https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW) | CRM product runtime, workflows and data contracts |
 | Publishing | [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Editorial, SEO and publishing handoff |
-| Blogger Theme | [TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Blogger XML, design system, responsive layout and assets |
+| Blogger Theme | [Blogger Theme Design Center](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Blogger XML, design system, responsive layout and assets |
 | Registry / Discovery | [GitHub-SEO-Spider-Web-](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Public repository catalogue, discovery and verified status links |
 
-These links provide portfolio navigation only. They do not, by themselves, prove a runtime integration, data flow, deployment or automated connection. This repository retains its own purpose, source history, licence, technical boundaries and maintenance status.
+## Repository identity
 
----
+> **Repo Name:** TRTT-VOYAGE/TRTT-Spider-Web-Framework  
+> **Job:** Documentation and visual framework for the Spider Web work-cycle concept.  
+> **Connects To:** Six-hub links above are portfolio navigation only; no runtime dependency is verified here.  
+> **Input:** Maintainer-authored architecture notes, task scope and GitHub PR/check metadata.  
+> **Output:** SVG architecture diagram and workflow documentation.  
+> **Rule:** [TheRules — Owner-Governed GitOps Pipeline](https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/governance/OWNER-GOVERNED-GITOPS-PIPELINE.md).
 
-## Six-Hub README Image Gallery
+## Boundaries and evidence
 
-Each image is the official visual asset used by that hub's own README. Select an image to open the corresponding repository README. These are README artwork previews, not full-page screenshots or proof of a technical integration.
+- No direct push to `main`; use a dedicated feature branch and a focused Child PR.
+- No Mother PR and no unrelated multi-task PR.
+- No self-approval, required-review bypass or failed-check bypass.
+- Merge only under the active Owner delegation, with exact-head checks, required human reviews, mergeability and GitHub permissions satisfied.
+- No branch deletion, release or deployment is included in this change.
+- Report `PASS`, `FAIL`, `NOT TESTED`, `BLOCKED` and `WAITING FOR OWNER` accurately.
 
-<div align="center">
-<table>
-<tr>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/TheRules/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/assets/brand/trtt-voyage-the-rules-banner.svg" alt="TheRules — Governance README" width="180"></a><br><sub>GOVERNANCE · TheRules</sub></td>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/01-sovereign-ai-os.svg" alt="DR-DK Sovereign AI OS — Factory README" width="180"></a><br><sub>FACTORY · DR-DK SOVEREIGN AI OS</sub></td>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/02-clientflow.svg" alt="TRTT ClientFlow — CRM Product README" width="180"></a><br><sub>CRM PRODUCT · TRTT-CLIENTFLOW</sub></td>
-</tr>
-<tr>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/03-publishing.svg" alt="TRTT Voyage Publishing — Publishing README" width="180"></a><br><sub>PUBLISHING · TRTT Voyage Publishing</sub></td>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/04-blogger-theme.svg" alt="Blogger Theme Design Center — Presentation README" width="180"></a><br><sub>BLOGGER THEME · DESIGN CENTER</sub></td>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/05-github-seo-spider-web.svg" alt="GitHub SEO Spider Web — Discovery README" width="180"></a><br><sub>DISCOVERY · GITHUB SEO SPIDER WEB</sub></td>
-</tr>
-</table>
-</div>
-
-> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
-
----
-
-## Public Spider Web Connection
-
-- **Public directory:** [TRTT Voyage Spider Web](https://trtt-voyage.github.io/TRTT-Voyage-Publishing-Website/spider-web.html)
-- **Repository role:** Spider Web framework workspace
-- **Directory relationship:** Public portfolio listing and navigation only.
-- **Technical dependency:** `false` — this listing does not establish a runtime, API, shared-data, deployment, or automated workflow integration.
-- **Registry source:** [public-spider-web-graph.json](https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json)
-
-Lists the framework as a public portfolio and discovery entry; no framework code or runtime dependency is introduced. The directory link is a discovery aid, not a claim of production readiness, external validation, search ranking, or a technical integration.
+**TRTT Voyage:** Thinking · Roksana · Truth · Travel.
