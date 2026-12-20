@@ -1,0 +1,28 @@
+{
+  "contract_id": "TRTT.DISCOVERY_TO_FRAMEWORK.NAVIGATION",
+  "contract_version": "1.0.0",
+  "producer": {
+    "repository": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
+    "role": "public_discovery_directory"
+  },
+  "consumer": {
+    "repository": "TRTT-VOYAGE/TRTT-Spider-Web-Framework",
+    "role": "integration_contract_steward"
+  },
+  "relationship": "portfolio_navigation",
+  "boundary": {
+    "runtime_dependency": false,
+    "data_exchange": false,
+    "execution_enabled": false
+  },
+  "evidence": {
+    "status": "NOT_TESTED",
+    "source_refs": [
+      "https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json"
+    ],
+    "checks": [
+      "Example validates the documentation-only relationship shape",
+      "No runtime integration is asserted"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TRTT-VOYAGE/TRTT-Spider-Web-Framework/blob/main/schemas/hub-integration-contract.schema.json",
+  "title": "TRTT Voyage Hub Integration Contract",
+  "description": "Documentation-only interface envelope. It does not activate runtime integration.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contract_id", "contract_version", "producer", "consumer", "relationship", "boundary", "evidence"],
+  "properties": {
+    "contract_id": {"type": "string", "pattern": "^[A-Z0-9][A-Z0-9._-]{2,63}$"},
+    "contract_version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "producer": {"$ref": "#/$defs/endpoint"},
+    "consumer": {"$ref": "#/$defs/endpoint"},
+    "relationship": {"enum": ["portfolio_navigation", "contract_only", "runtime_integration"]},
+    "boundary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["runtime_dependency", "data_exchange", "execution_enabled"],
+      "properties": {
+        "runtime_dependency": {"type": "boolean"},
+        "data_exchange": {"type": "boolean"},
+        "execution_enabled": {"type": "boolean"}
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "source_refs", "checks"],
+      "properties": {
+        "status": {"enum": ["NOT_TESTED", "NOT_VERIFIED", "PASS", "FAIL", "BLOCKED"]},
+        "source_refs": {"type": "array", "items": {"type": "string", "format": "uri"}, "uniqueItems": true},
+        "checks": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  },
+  "$defs": {
+    "endpoint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["repository", "role"],
+      "properties": {
+        "repository": {"type": "string", "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"},
+        "role": {"type": "string", "minLength": 2, "maxLength": 80}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"relationship": {"enum": ["portfolio_navigation", "contract_only"]}}, "required": ["relationship"]},
+      "then": {"properties": {"boundary": {"properties": {"runtime_dependency": {"const": false}, "data_exchange": {"const": false}, "execution_enabled": {"const": false}}}}}
+    }
+  ]
+}

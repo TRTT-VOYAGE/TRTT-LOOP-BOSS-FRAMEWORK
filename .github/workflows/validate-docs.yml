@@ -6,6 +6,10 @@ on:
     paths:
       - "README.md"
       - "assets/diamond-king-infinite-loop.svg"
+      - "docs/**"
+      - "schemas/**"
+      - "examples/**"
+      - "tests/**"
       - ".github/workflows/validate-docs.yml"
   push:
     branches:
@@ -13,6 +17,10 @@ on:
     paths:
       - "README.md"
       - "assets/diamond-king-infinite-loop.svg"
+      - "docs/**"
+      - "schemas/**"
+      - "examples/**"
+      - "tests/**"
       - ".github/workflows/validate-docs.yml"
 
 permissions:
@@ -55,3 +63,6 @@ jobs:
           print("PASS: README identity/content markers are present.")
           print("PASS: Architecture SVG is well-formed XML and contains required labels.")
           PY
+          python -m json.tool schemas/hub-integration-contract.schema.json > /dev/null
+          python -m json.tool examples/hub-integration.contract.example.json > /dev/null
+          python -m unittest discover -s tests -v
