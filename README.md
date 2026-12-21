@@ -101,3 +101,14 @@ See [LOOP BOSS Identity Asset Placement Contract](docs/LOOP-BOSS-IDENTITY-ASSET-
 **LOOP BOSS — DIAMOND KING LOOP**  
 **DIAMOND KING ASSISTANT · ABU TAHER | DIAMOND KING**  
 **Spider Web Loop → GUP Loop → Repeat.**
+
+
+## Hub Integration Contract
+
+This repository defines the documentation-only interface envelope for cross-hub relationships. It does not enable runtime connections or data exchange.
+
+- [Integration Contract](docs/INTEGRATION-CONTRACT.md)
+- [JSON Schema](schemas/hub-integration-contract.schema.json)
+- [Example](examples/hub-integration.contract.example.json)
+- [Fixture tests](tests/test_integration_contract.py)
+
